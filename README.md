@@ -1,1 +1,1 @@
-"# LucasChess-Updates" 
+Managing updates for LucasChessR6
