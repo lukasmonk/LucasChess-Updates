@@ -19,5 +19,6 @@ They are **not installers** and **not the application**.
 ## Looking for Lucas Chess?
 
 - Official site: https://lucaschess.pythonanywhere.com
-- Source code and downloads: https://github.com/lukasmonk/lucaschessR6
+- Source code: https://github.com/lukasmonk/lucaschessR6
+- Releases: https://github.com/lukasmonk/lucaschessR6/releases
 
