@@ -1,2 +1,3 @@
 C 0631 https://github.com/lukasmonk/LucasChess-Updates/releases/download/R6.3/update6_3_1_linux.zip 18747611
 C 0632 https://github.com/lukasmonk/LucasChess-Updates/releases/download/R6.3/update6_3_2_linux.zip 55365
+C 0633 https://github.com/lukasmonk/LucasChess-Updates/releases/download/R6.3/update6_3_3_linux.zip 4138813
